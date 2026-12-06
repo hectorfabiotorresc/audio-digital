@@ -44,7 +44,7 @@ Each hint used takes **0.25** off the weight of a correct answer (`PESO_PISTA`),
 - **Up** one level after **2 correct in a row** with no hints and no “Show the step”.
 - **Down** one level after **2 failed problems in a row**, or if the last two repeat the same error code.
 - From N0 you move to N1 after watching an example. N4 is the ceiling and N0 the floor.
-- Practising at a lower level than the stored one doesn’t lower it: the lesson sets the level per screen (N1–N2 on 6, N3 on 7, N4 on 8).
+- Practicing at a lower level than the stored one doesn’t lower it: the lesson sets the level per screen (N1–N2 on 6, N3 on 7, N4 on 8).
 
 **Collapsed steps.** Inside a larger procedure, a step from an already-mastered skill shows collapsed and only asks for the final value (`vistaProcedimiento`, field `colapsable`). That way B07 isn’t taught again in the 31 topics where it appears.
 
@@ -62,7 +62,7 @@ Getting all three screen 0 problems right, or passing a skill in the entry diagn
 
 - **Schedule:** simplified FSRS (`repasar`), the same as in Music Theory. The first review comes **2 days** after mastering (`PRIMER_REPASO_DIAS`). A review is rated 1 if failed, 2 if correct with hints and 3 if correct and clean.
 - **It can be lost:** unlike Music Theory, here **2 failures in a row in review** (`FALLOS_PARA_PERDER`) send the skill back to “to review” (`perderDominio`). Sessions and streak are cleared, and mastery P(L) is capped at 0.6: all four conditions must be met again.
-- **“Today”:** opens each session with a **3-to-6-problem** review (`REPASO_MIN`, `REPASO_MAX`; about 4 to 8 minutes) mixing due or lost skills with their neighbours in the tree. In the mix, the student first picks the procedure. Then comes the recommended lesson, with a cap of 6 new lessons per week (14 in the levelling week).
+- **“Today”:** opens each session with a **3-to-6-problem** review (`REPASO_MIN`, `REPASO_MAX`; about 4 to 8 minutes) mixing due or lost skills with their neighbors in the tree. In the mix, the student first picks the procedure. Then comes the recommended lesson, with a cap of 6 new lessons per week (14 in the levelling week).
 
 ## The weak step
 

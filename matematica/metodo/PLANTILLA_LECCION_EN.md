@@ -11,7 +11,7 @@ Every lesson has the same screens, in the same order (`PANTALLAS` in `tipos.ts`;
 | 0 | Already know it? (`ya_lo_sabes`) | Three problems with no hints. With all three right, the skill becomes “presumed” and jumps to the wrap-up. | Procedures (the fixed ones METODO.md asks for, if any) |
 | 1 | The sound question (`pregunta_sonido`) | Two sounds, A and B, and a question; the prediction is stored ungraded. | `leccion.pregunta`, `sonidoAB`, `opcionesPrediccion` |
 | 2 | Animation (`animacion`) | First the student **plays** with an object; then **watches** 6 segments with subtitles and a pause to predict. 60–120 s. | `leccion.escena` (from `ESCENA_DE_HABILIDAD`), `leccion.juego` |
-| 3 | The idea in words (`idea`) | The rule in one sentence, then in coloured symbols, the anchors and “Where the metaphor breaks”. | `reglaPalabras`, `reglaSimbolos`, `reglaVoz`, `anclas`, `seRompe` |
+| 3 | The idea in words (`idea`) | The rule in one sentence, then in colored symbols, the anchors and “Where the metaphor breaks”. | `reglaPalabras`, `reglaSimbolos`, `reglaVoz`, `anclas`, `seRompe` |
 | 4 | The step-by-step procedure (`procedimiento`) | The 7-step master recipe and the skill’s step card. | `procedimientos[0].pasos` |
 | 5 | Worked example (`ejemplo_resuelto`, N0) | The steps one by one with the video’s numbers; “why this step?” and a prediction of the last one. | `procedimientos[0].video`, `resuelto`, `porQue` |
 | 6 | Fill in the steps (`pasos_huecos`, N1–N2) | New numbers; the last step is missing, then the last two… Then guided work and “Spot the mistake”. | `generar`, `errores` |
@@ -66,5 +66,5 @@ Once registered, the lesson is tested on its own: suites 3 and 5–9 walk its pr
 2. `npx vitest run pruebas/03 pruebas/05 pruebas/06 pruebas/07 pruebas/08 pruebas/09 pruebas/10 pruebas/14 pruebas/15` all green.
 3. For every typical error, its value is told apart from the correct one in at least 200 seeds per level.
 4. A student who rounds to 3 figures and carries on with their own values is accepted at every step (suite 6).
-5. Most simulated errors from METODO.md §4.3 are recognised by a code (pilot target: 70% or more), with zero false diagnoses.
+5. Most simulated errors from METODO.md §4.3 are recognized by a code (pilot target: 70% or more), with zero false diagnoses.
 6. `node herramientas/catalogo_errores.mjs` to regenerate the catalogue and `node herramientas/plataforma_intacta.mjs` (“Plataforma intacta”).

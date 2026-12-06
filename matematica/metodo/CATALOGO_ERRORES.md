@@ -1,6 +1,6 @@
 # Catálogo de errores típicos
 
-*Generado por `herramientas/catalogo_errores.mjs` desde `web/src/motor_pasos/diagnostico.ts` y el contenido registrado, el 2026-11-28. No se edita a mano: se vuelve a generar.*
+*Generado por `herramientas/catalogo_errores.mjs` desde `web/src/motor_pasos/diagnostico.ts` y el contenido registrado, el 2026-12-05. No se edita a mano: se vuelve a generar.*
 
 Cada error típico es una pequeña función que calcula **el valor que obtendría quien comete ese error** (METODO.md §4.3). Si la respuesta coincide con ese valor —dentro de la tolerancia del paso, medida en el valor del error— y no con el correcto, se muestra su mensaje en tres partes: qué pasó, por qué no sirve y qué hacer. El mensaje nunca trae el valor esperado.
 

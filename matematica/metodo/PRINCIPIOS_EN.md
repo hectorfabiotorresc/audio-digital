@@ -12,9 +12,9 @@ We go from the concrete to the drawing and from the drawing to the symbol. The s
 - **In the code:** screen 2 (animation) comes before screen 3 (the rule in words, then in symbols), and the formula is built from tiles only in practice (the `armar` step).
 
 ### 2. Animation builds the idea
-It comes in short segments, one colour per quantity and nothing decorative.
+It comes in short segments, one color per quantity and nothing decorative.
 - **Basis:** Mayer’s multimedia principles (segmenting, signalling, coherence).
-- **In the code:** each scene has 6 segments (object, handling, drawing, rule, symbols, prediction) with subtitles always on; colours come from `COLOR_MAGNITUD` (amplitude and frequency blue, time and period orange, samples green, counts purple).
+- **In the code:** each scene has 6 segments (object, handling, drawing, rule, symbols, prediction) with subtitles always on; colors come from `COLOR_MAGNITUD` (amplitude and frequency blue, time and period orange, samples green, counts purple).
 
 ### 3. Sound opens and closes every lesson
 The lesson starts with a question you hear and ends with a number you check by ear.
@@ -31,7 +31,7 @@ Students move from watching to filling gaps (from the last step backwards), then
 - **Basis:** Worked-example effect (Sweller) and backward fading (Renkl and Atkinson).
 - **In the code:** levels N0 Watch, N1 Complete, N2 Guided, N3 On your own and N4 Transfer (`motor_pasos/andamiaje.ts`). In N1 the last step is missing first, then the last two, and so on until all are.
 
-### 6. Every step is practised and checked
+### 6. Every step is practiced and checked
 A wrong step is caught where it happens, and rounding doesn’t cost you the following steps.
 - **Basis:** Step-based tutoring (VanLehn, 2011).
 - **In the code:** each step’s expected value is recomputed from the values the student wrote (carried error). The base tolerance is 0.5% relative, 0.05 dB in dB steps or 3 significant figures, plus what their rounding propagates. If rounding moves the result more than 3% away, the step is accepted with the note “keep three figures”.
@@ -49,14 +49,14 @@ A skill is mastered when it is solved without help, in two separate sessions.
 ### 9. Spaced and interleaved review
 Each session starts with a short review that mixes skills, and the student chooses which procedure to use.
 - **Basis:** Spacing; interleaving (Rohrer and Taylor, 2007).
-- **In the code:** the “Today” page builds a 3-to-6-problem review from due skills and their neighbours in the tree; in the mix, the student first picks the procedure from named tiles.
+- **In the code:** the “Today” page builds a 3-to-6-problem review from due skills and their neighbors in the tree; in the mix, the student first picks the procedure from named tiles.
 
 ### 10. Just in time, with a cap
 Each skill is taught in the week the course really needs it. Before that it only appears as an “idea”, and there is a weekly cap on new lessons.
 - **Basis:** Cognitive load, and students who work and study remotely.
 - **In the code:** 14 levelling lessons in week 1 and a cap of 6 new lessons per week from week 2. A skill from a future week shows as an “idea”. Details in `SECUENCIA_EN.md`.
 
-### 11. Plain language for adults, with a calculator and rigour at the end
+### 11. Plain language for adults, with a calculator and rigor at the end
 Short sentences and everyday metaphors, no cartoons. Each metaphor says where it stops working, and each lesson ends with the exact definition.
 - **Basis:** The student profile: first-semester technical students with no maths course.
 - **In the code:** suite 14 measures sentences (15 words or fewer, cap 20) and readability (Fernández-Huerta and Flesch ≥ 60), requires the “Where the metaphor breaks” box, and checks that no technical word appears before its definition. Details in `GUIA_DE_LENGUAJE_EN.md`.
@@ -64,7 +64,7 @@ Short sentences and everyday metaphors, no cartoons. Each metaphor says where it
 ### 12. Do, don’t choose
 Students write numbers and expressions and handle graphs. They only choose when what they choose is a name.
 - **Basis:** “Learning by doing”, the teacher’s preference.
-- **In the code:** nearly every step is a box that reads numbers, expressions and units (no `eval`). Only `elegir` and `comprobar` steps offer options, and those options are names (positive or negative, metres or seconds).
+- **In the code:** nearly every step is a box that reads numbers, expressions and units (no `eval`). Only `elegir` and `comprobar` steps offer options, and those options are names (positive or negative, meters or seconds).
 
 ## What these principles rule out
 
@@ -76,4 +76,4 @@ Students write numbers and expressions and handle graphs. They only choose when 
 
 ## Related documents
 
-`SECUENCIA_EN.md` (what is taught each week), `PLANTILLA_LECCION_EN.md` (how a lesson is written), `GUIA_DE_LENGUAJE_EN.md` (tone and text rules), `DOMINIO_EN.md` (when a skill counts as mastered) and `CATALOGO_ERRORES_EN.md` (the errors the engine recognises, generated from the code).
+`SECUENCIA_EN.md` (what is taught each week), `PLANTILLA_LECCION_EN.md` (how a lesson is written), `GUIA_DE_LENGUAJE_EN.md` (tone and text rules), `DOMINIO_EN.md` (when a skill counts as mastered) and `CATALOGO_ERRORES_EN.md` (the errors the engine recognizes, generated from the code).
