@@ -1,6 +1,6 @@
 # Principios del método
 
-*Matemática del Audio, paso a paso · Audio Digital · TSPM, Universidad de Caldas. Documento para docentes, sacado de `METODO.md` §2 y de lo que hace el código del sitio (`web/src`). La página `#/metodo` muestra estos mismos 12 principios.*
+*Matemática del Audio, paso a paso · Audio Digital · MPSD, Universidad de Caldas. Documento para docentes, sacado de `METODO.md` §2 y de lo que hace el código del sitio (`web/src`). La página `#/metodo` muestra estos mismos 12 principios.*
 
 El método enseña la matemática del curso como para niños, sin infantilizar. La unidad de enseñanza es la **habilidad matemática**, no el tema de audio: 54 habilidades, en el orden de las 16 semanas, cada una con la misma plantilla de 10 pantallas. Cada paso se corrige.
 
@@ -58,7 +58,7 @@ Cada habilidad se enseña la semana en que el curso la necesita. Antes solo apar
 
 ### 11. Lenguaje llano para adultos, con calculadora y con rigor al final
 Frases cortas y metáforas de la vida diaria, sin caricaturas. Cada metáfora dice dónde deja de funcionar, y cada lección cierra con la definición exacta.
-- **Fundamento:** El perfil del estudiante: técnico profesional de primer semestre sin asignatura de matemática.
+- **Fundamento:** El perfil del estudiante: estudiante de primer semestre de la maestría sin asignatura de matemática.
 - **En el código:** la suite 14 mide las frases (15 palabras o menos, tope 20), la legibilidad (Fernández-Huerta y Flesch ≥ 60), exige el recuadro «Dónde se rompe la metáfora» y que ninguna palabra técnica aparezca antes de su definición. Detalle en `GUIA_DE_LENGUAJE.md`.
 
 ### 12. Hacer, no elegir

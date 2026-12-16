@@ -1,6 +1,6 @@
 # Principles of the method
 
-*Audio Math, Step by Step · Digital Audio · TSPM, Universidad de Caldas. A document for teachers, drawn from `METODO.md` §2 and from what the site’s code (`web/src`) actually does. The `#/metodo` page shows these same 12 principles.*
+*Audio Math, Step by Step · Digital Audio · MPSD, Universidad de Caldas. A document for teachers, drawn from `METODO.md` §2 and from what the site’s code (`web/src`) actually does. The `#/metodo` page shows these same 12 principles.*
 
 The method teaches the course’s maths in plain terms, without talking down. The unit of teaching is the **math skill**, not the audio topic: 54 skills, in the order of the 16 weeks, each with the same 10-screen template. Every step is checked.
 
@@ -58,7 +58,7 @@ Each skill is taught in the week the course really needs it. Before that it only
 
 ### 11. Plain language for adults, with a calculator and rigor at the end
 Short sentences and everyday metaphors, no cartoons. Each metaphor says where it stops working, and each lesson ends with the exact definition.
-- **Basis:** The student profile: first-semester technical students with no maths course.
+- **Basis:** The student profile: first-semester master's students with no maths course.
 - **In the code:** suite 14 measures sentences (15 words or fewer, cap 20) and readability (Fernández-Huerta and Flesch ≥ 60), requires the “Where the metaphor breaks” box, and checks that no technical word appears before its definition. Details in `GUIA_DE_LENGUAJE_EN.md`.
 
 ### 12. Do, don’t choose

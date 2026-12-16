@@ -4,7 +4,7 @@
 
 ## El tono: como para niños, sin infantilizar
 
-El estudiante es un adulto: técnico profesional de primer semestre, que trabaja y estudia a distancia, a menudo en el celular, sin asignatura de matemática. «Como para niños» quiere decir **claro y concreto**, no infantil.
+El estudiante es un adulto: estudiante de primer semestre de la maestría, que trabaja y estudia a distancia, a menudo en el celular, sin asignatura de matemática. «Como para niños» quiere decir **claro y concreto**, no infantil.
 
 - **Sí:** frases cortas, objetos cotidianos y del estudio de grabación (una escalera, un collar de cuentas, un edificio con pisos, un columpio, un medidor, una consola), verbos de acción («divide», «cuenta los pisos», «multiplica»), la cuenta escrita con sus números.
 - **No:** diminutivos («numerito», «ondita», «rayitas», «pedacito», «golpecitos»: la suite 14 los busca en todo el texto del piloto), exclamaciones de ánimo vacías («¡Muy bien, campeón!»), «fácil» o «sencillo» (si no le resulta fácil, se siente torpe), caricaturas, preguntas retóricas largas.

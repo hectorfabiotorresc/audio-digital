@@ -4,7 +4,7 @@
 
 ## The tone: plain, without talking down
 
-The student is an adult: a first-semester technical student who works and studies remotely, often on a phone, with no maths course. “As if for children” means **clear and concrete**, not childish.
+The student is an adult: a first-semester master’s student who works and studies remotely, often on a phone, with no maths course. “As if for children” means **clear and concrete**, not childish.
 
 - **Yes:** short sentences, everyday and studio objects (a staircase, a string of beads, a building with floors, a swing, a meter, a mixing desk), action verbs (“divide”, “count the floors”, “multiply”), the calculation written out with its numbers.
 - **No:** baby talk or cute diminutives (in Spanish «numerito», «ondita», «rayitas», «pedacito», «golpecitos»: suite 14 searches the whole pilot text for them), empty cheering (“Great job, champ!”), “easy” or “simple” (if it isn’t easy for them, they feel slow), cartoons, long rhetorical questions.
